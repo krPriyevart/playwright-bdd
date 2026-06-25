@@ -1,0 +1,27 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Playwright-specific test outputs
+test-results/
+playwright-report/
+blob-report/
+playwright/.local-browsers/
+
+# Environment variables and secrets (Never commit these!)
+.env
+.env.local
+*.pem
+
+# Local IDE configuration files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Operating System system files
+.DS_Store
+Thumbs.db
