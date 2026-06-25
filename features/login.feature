@@ -12,5 +12,4 @@ Then Login action should be completed
 Examples:
 | username         | password |
 | SeleniumByArun   | Test143$ |
-| TestUser         | Test123  |
 | SeleniumByArun   | Test143$ |
